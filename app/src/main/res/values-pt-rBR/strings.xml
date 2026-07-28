@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AccountFlow</string>
+    <string name="accountflow">AccountFlow</string>
+    <string name="view_entries">VER LANÇAMENTOS</string>
+    <string name="choose_language">Alterar Linguagem -</string>
+    <string name="revenue_amount">Valor receita</string>
+    <string name="choose_the_value_type">Alterar o Valor</string>
+    <string name="entry_successfully_added">Dados incluidos com sucesso</string>
+    <string name="clear_data">APAGAR REGISTROS BANCO</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="Fill_in_all_fields">Completar todos os campos</string>
+    <string name="Data_deleted">Dados apagados</string>
+    <string name="description">Descrição</string>
+    <string name="valuehint">Valor</string>
+    <string name="record">LANÇAR</string>
+    <string name="select_date">Selecionar Data</string>
+    <string name="todo">TODO</string>
+    <string name="value">Valor</string>
+    <string name="confirm_clear">Voce quer apagar todos os dados do banco?</string>
+    <string name="expense_amount">Valor despesa</string>
+    <string name="error_saving_record">Erro ao salvar registro</string>
+    <string name="saldo_total_r_2f">Saldo Total: R$ %.2f</string>
+</resources>

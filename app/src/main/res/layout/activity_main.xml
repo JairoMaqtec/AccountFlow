@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <Button
+            android:id="@+id/bt_list"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/view_entries"
+            app:layout_constraintStart_toStartOf="@+id/iv_date"
+            app:layout_constraintTop_toBottomOf="@+id/bt_record" />
+
+        <Button
+            android:id="@+id/bt_clear"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="128dp"
+            android:backgroundTint="#B71C1C"
+            android:text="@string/clear_data"
+            app:layout_constraintStart_toStartOf="@+id/iv_date"
+            app:layout_constraintTop_toBottomOf="@+id/bt_list" />
+
+        <ImageView
+            android:id="@+id/iv_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:importantForAccessibility="no"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_type" />
+
+        <TextView
+            android:id="@+id/tv_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:selectAllOnFocus="false"
+            android:text="@string/choose_the_value_type"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_type"
+            app:layout_constraintStart_toEndOf="@+id/iv_type"
+            app:layout_constraintTop_toTopOf="@+id/iv_type" />
+
+        <RadioGroup
+            android:id="@+id/rg_selectType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:checkedButton="@id/rb_income"
+            app:layout_constraintStart_toStartOf="@+id/tv_type"
+            app:layout_constraintTop_toBottomOf="@+id/tv_type">
+
+            <RadioButton
+                android:id="@+id/rb_income"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:text="@string/revenue_amount"
+                android:textColor="#2E7D32"
+                android:textColorLink="#8BC34A" />
+
+            <RadioButton
+                android:id="@+id/rb_expense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/expense_amount"
+                android:textColor="#DD2C00" />
+        </RadioGroup>
+
+        <ImageView
+            android:id="@+id/iv_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:importantForAccessibility="no"
+            app:layout_constraintStart_toStartOf="@+id/iv_type"
+            app:layout_constraintTop_toBottomOf="@+id/ti_value"
+            app:srcCompat="@drawable/ic_description" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/ti_description"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            app:boxStrokeColor="#673AB7"
+            app:hintTextColor="#673AB7"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_description"
+            app:layout_constraintStart_toEndOf="@+id/iv_description"
+            app:layout_constraintTop_toTopOf="@+id/iv_description">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_description"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/todo"
+                android:hint="@string/description"
+                android:imeOptions="actionDone"
+                android:importantForAccessibility="no"
+                android:inputType="text"
+                android:textColorHint="#546E7A"
+                app:textInputLayoutFocusedRectEnabled="false"
+                tools:ignore="ContentDescription,TextContrastCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ImageView
+            android:id="@+id/iv_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:layout_constraintStart_toStartOf="@+id/iv_type"
+            app:layout_constraintTop_toBottomOf="@+id/rg_selectType"
+            app:srcCompat="@drawable/ic_money"
+            tools:ignore="ContentDescription" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/ti_value"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:hint="@string/valuehint"
+            app:boxStrokeColor="#673AB7"
+            app:hintTextColor="#673AB7"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_value"
+            app:layout_constraintStart_toEndOf="@+id/iv_value"
+            app:layout_constraintTop_toTopOf="@+id/iv_value">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_value"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:hint="@string/value"
+                android:inputType="number|numberDecimal|numberSigned"
+                android:textColorHint="#546E7A"
+                tools:ignore="TextContrastCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ImageView
+            android:id="@+id/iv_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:importantForAccessibility="no"
+            app:layout_constraintStart_toStartOf="@+id/iv_description"
+            app:layout_constraintTop_toBottomOf="@+id/ti_description"
+            app:srcCompat="@drawable/ic_dataset" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/ti_date"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            app:boxStrokeColor="#673AB7"
+            app:hintTextColor="#673AB7"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_date"
+            app:layout_constraintStart_toEndOf="@+id/iv_date"
+            app:layout_constraintTop_toTopOf="@+id/iv_date">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_date"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="@string/select_date"
+                android:inputType="none"
+                android:textColorHint="#546E7A"
+                tools:ignore="TextContrastCheck" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button
+            android:id="@+id/bt_record"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:importantForAccessibility="no"
+            android:text="@string/record"
+            android:textColorLink="#673AB7"
+            app:layout_constraintStart_toStartOf="@+id/iv_date"
+            app:layout_constraintTop_toBottomOf="@+id/ti_date" />
+
+        <ImageView
+            android:id="@+id/iv_br"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:importantForAccessibility="no"
+            app:layout_constraintStart_toStartOf="@+id/iv_date"
+            app:layout_constraintTop_toBottomOf="@+id/tv_chooseLanguage"
+            app:srcCompat="@drawable/iconebr" />
+
+        <ImageView
+            android:id="@+id/iv_en"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="32dp"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_br"
+            app:layout_constraintStart_toEndOf="@+id/iv_br"
+            app:layout_constraintTop_toTopOf="@+id/iv_br"
+            app:srcCompat="@drawable/iconeen"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tv_chooseLanguage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:importantForAccessibility="no"
+            android:text="@string/choose_language"
+            android:textColorLink="#00BCD4"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_language"
+            app:layout_constraintStart_toEndOf="@+id/iv_language"
+            app:layout_constraintTop_toTopOf="@+id/iv_language" />
+
+        <ImageView
+            android:id="@+id/iv_language"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:layout_constraintStart_toStartOf="@+id/iv_type"
+            app:layout_constraintTop_toBottomOf="@+id/bt_list"
+            app:srcCompat="@drawable/ic_linguage"
+            tools:ignore="ContentDescription" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

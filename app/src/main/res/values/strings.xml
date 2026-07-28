@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AccountFlow</string>
+    <string name="accountflow">AccountFlow</string>
+    <string name="description">Description</string>
+    <string name="select_date">Select Date</string>
+    <string name="expense_amount">Expense amount</string>
+    <string name="revenue_amount">Revenue amount</string>
+    <string name="choose_the_value_type">Choose the value type -</string>
+    <string name="todo">TODO</string>
+    <string name="value">Value</string>
+    <string name="valuehint">Value</string>
+    <string name="record">RECORD</string>
+    <string name="view_entries">VIEW ENTRIES</string>
+    <string name="choose_language">Choose Language -</string>
+    <string name="entry_successfully_added">Entry successfully added</string>
+    <string name="clear_data">CLEAR ALL DATA</string>
+    <string name="confirm_clear">Are you sure you want to delete all records?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="Fill_in_all_fields">Fill in all fields</string>
+    <string name="Data_deleted">Data deleted</string>
+    <string name="error_saving_record">Error saving record</string>
+    <string name="saldo_total_r_2f">Total Balance : $ %.2f</string>
+</resources>

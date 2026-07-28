@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AccountFlow" parent="Theme.Material3.DayNight">
+    <!-- Mudando para ter a barra padrão -->
+
+    </style>
+
+    <style name="Theme.AccountFlow" parent="Base.Theme.AccountFlow" />
+</resources>
